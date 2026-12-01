@@ -1,0 +1,9 @@
+body{
+    margin: 0;
+    font-family: 'Nunito', 'Segoe UI', Arial, sans-serif;
+    color: whitesmoke;
+    background-color: #0f3d2e;
+}
+h1, h2, h3{
+    font-family: Georgia, serif;
+}

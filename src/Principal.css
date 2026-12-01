@@ -1,0 +1,128 @@
+/* ---------- ESTRUCTURA GENERAL ---------- */
+.maqueta{
+    display: grid;
+    grid-template-columns: 1fr 260px;
+    grid-template-areas:
+        "titulo titulo"
+        "menu menu"
+        "contenido redes"
+        "footer footer";
+    gap: 18px;
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 18px;
+}
+.zona-titulo{ grid-area: titulo; }
+.zona-menu{ grid-area: menu; }
+.zona-contenido{ grid-area: contenido; }
+.zona-redes{ grid-area: redes; }
+.zona-footer{ grid-area: footer; }
+
+/* ---------- TITULO ---------- */
+.titulo{
+    text-align: center;
+    padding: 10px;
+}
+.titulo h1{
+    margin: 0 0 6px;
+    font-size: 4rem;
+    color: #fff6e5;
+    text-shadow: 0 3px 0 #b3202a, 0 0 24px rgba(245, 197, 66, 0.55);
+}
+.titulo p{
+    margin: 0;
+    font-size: 1.1rem;
+    color: #e6d9bd;
+}
+
+/* ---------- MENU ---------- */
+.menu{
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    margin: 0;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.3);
+    border: 1px solid #a98a2f;
+    border-radius: 999px;
+}
+.menu li{
+    flex: 1;
+}
+.menu a{
+    display: block;
+    padding: 10px 14px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 700;
+    color: #fff6e5;
+    border-radius: 999px;
+    transition: background-color 0.2s, transform 0.2s;
+}
+.menu a:hover{
+    background-color: #b3202a;
+    transform: translateY(-2px);
+}
+
+/* ---------- CONTENIDO ---------- */
+.zona-contenido{
+    background-color: #fffaf0;
+    color: #2b2118;
+    border-radius: 20px;
+    border-top: 6px solid #b3202a;
+    padding: 28px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+/* ---------- REDES SOCIALES ---------- */
+.redes{
+    background-color: rgba(0, 0, 0, 0.3);
+    border: 1px solid #a98a2f;
+    border-radius: 20px;
+    padding: 20px;
+}
+.redes h3{
+    margin: 0 0 14px;
+    font-size: 1.7rem;
+    color: #f5c542;
+    text-align: center;
+}
+.redes ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.redes li{
+    margin-bottom: 10px;
+}
+.redes a{
+    display: block;
+    padding: 10px 14px;
+    color: #fff6e5;
+    text-decoration: none;
+    font-weight: 700;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    transition: background-color 0.2s, transform 0.2s;
+}
+.redes a:hover{
+    background-color: #b3202a;
+    transform: translateX(4px);
+}
+
+/* ---------- FOOTER ---------- */
+.zona-footer{
+    text-align: center;
+    padding: 18px;
+    background-color: rgba(0, 0, 0, 0.35);
+    border-top: 3px solid #f5c542;
+    border-radius: 16px;
+}
+.footer p{
+    margin: 2px 0;
+}
+.footer .nombre{
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: #f5c542;
+}
